@@ -1,0 +1,16 @@
+name: frac_calc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - jupyterlab
+  - ipython
+  - matplotlib
+  - seaborn
+  - pandas
+  - kagglehub
+  - ipywidgets
+  - lcapy
+  - pip:
+    - autoeis
+
